@@ -1,0 +1,1 @@
+This function should be called from a models main function, just before or after the `tw_opt_add` call for your model. This must be called before `tw_init`.
