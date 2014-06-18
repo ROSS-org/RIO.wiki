@@ -7,3 +7,8 @@ Function:
 Declaration: [io.h](http://github.com/gonsie/ROSSIO/blob/master/io.h)
 
 Definition: [io-mpi.c](http://github.com/gonsie/ROSSIO/blob/master/io-mpi.c)
+
+This adds the following command-line options:
+
+- `--io-files=n` where *n* is the number of files within the checkpoint
+- `--io-parts=n` where *n* is the total number of partitions within the checkpoint. Currently, it is assumed that each rank has an equal number of partitions. 
