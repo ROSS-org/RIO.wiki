@@ -9,6 +9,7 @@ The basic steps for getting started can be found [here](Adding ROSSIO).
 ## API Functions
 - [io_opts](io_opts)
 - [io_register_model_version](io_register_model_version)
+- [io_init](io_init)
 
 ## Model Functions
 - [model_serialize](model_serialize)
