@@ -7,9 +7,9 @@ Note: ROSSIO has currently only been tested with [gonsie/SR](http://github.com/g
 The basic steps for getting started can be found [here](Adding ROSSIO).
 
 ## API Functions
-- [io_opts]()
-- [io_register_model_version]()
+- [io_opts](io_opts)
+- [io_register_model_version](io_register_model_version)
 
 ## Model Functions
-- [model_serialize]()
-- [model_deserialize]()
+- [model_serialize](model_serialize)
+- [model_deserialize](model_deserialize)
