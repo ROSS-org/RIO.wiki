@@ -1,0 +1,1 @@
+See SR/differences/lp_types for the new LP type setup
