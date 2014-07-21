@@ -14,3 +14,4 @@ The basic steps for getting started can be found [here](Adding ROSSIO).
 ## Model Functions
 - [model_serialize](model_serialize)
 - [model_deserialize](model_deserialize)
+- [g_io_lp_types](g_io_lp_types)
