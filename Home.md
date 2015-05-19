@@ -1,10 +1,10 @@
-Welcome to the ROSSIO wiki!
+Welcome to the RIO wiki!
 
-This will document the API of ROSSIO and help you integrate it in to your ROSS model.
+This will document the API of RIO and help you integrate it in to your ROSS model.
 
-Note: ROSSIO has currently only been tested with [gonsie/SR](http://github.com/gonsie/SR).
+Note: RIO has currently only been tested with [ROSS:io branch](http://github.com/carothersc/ROSS/tree/io).
 
-The basic steps for getting started can be found [here](Adding ROSSIO).
+The basic steps for getting started can be found [here](Adding RIO).
 
 ## API Functions
 - [io_opts](io_opts)
